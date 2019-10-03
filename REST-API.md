@@ -5,6 +5,13 @@
 * Get info (email, pseudo, PP)
 * Get friends list
 * Get notifications
+* Get friends research results
+
+## Game
+
+* Get current live games
+* Get history games
+* Get live game update (or push from server ?)
 
 ## Market
 
@@ -18,6 +25,13 @@
 
 ## User
 
+* Add friend
+
+## Game
+
+* Create new live game
+* Invite new player
+
 ## Market
 
 * Add owned item
@@ -29,6 +43,11 @@
 * Update info (email, pseudo, PP)
 * Notification read
 
+## Game
+
+* Update live game state
+* Join live game
+
 # Actions DELETE (delete resources)
 
 ## User
@@ -36,6 +55,12 @@
 * Delete friend
 * Delete account
 * Delete notification
+
+## Game
+
+* Delete live game (only if game admin)
+* Delete game from history
+* Remove player from live game (only if game admin)
 
 ## Market
 
