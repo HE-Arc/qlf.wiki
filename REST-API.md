@@ -4,7 +4,6 @@
 
 * Get info (email, pseudo, PP)
 * Get friends list
-* Get notifications
 * Get friends research results
 
 ## Game
@@ -20,6 +19,10 @@
 * Get research results
 * Get game detailed info
 * Get updates
+
+## Notification
+
+* Get notifications
 
 # POST actions (create resources)
 
@@ -41,12 +44,15 @@
 ## User
 
 * Update info (email, pseudo, PP)
-* Notification read
 
 ## Game
 
 * Update live game state
 * Join live game
+
+## Notification
+
+* Notification read
 
 # Actions DELETE (delete resources)
 
@@ -54,7 +60,6 @@
 
 * Delete friend
 * Delete account
-* Delete notification
 
 ## Game
 
@@ -65,3 +70,7 @@
 ## Market
 
 * Delete owned item
+
+## Notification
+
+* Delete notification
