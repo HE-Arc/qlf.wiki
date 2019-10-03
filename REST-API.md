@@ -2,75 +2,77 @@
 
 ## User
 
-* Get info (email, pseudo, PP)
-* Get friends list
-* Get friends research results
+* [email, pseudo, PP] getInfo (userid)
+* List<User> getFriendsList (userid)
+* List<User> getFriendSearchResult (pattern)
 
 ## Game
 
-* Get current live games
-* Get history games
-* Get live game update (or push from server ?)
+* List<Game> getLiveGames (userid)
+* List<Game> getHistoryGames (userid)
+* Game getCurrentLiveGame (game, userid) ; or push from server ?
 
 ## Market
 
-* Get owned ? Or local ?
-* Get not owned list (with ID parameter to store last displayed item --> infinite scroll)
-* Get research results
-* Get game detailed info
-* Get updates
+* List<Template> getInstalledTemplates (userid) ; or locally stored ? android ? web client ?
+* List<Template> getUninstalledTemplates (userid, lastTemplateId)
+* List<Template> getTemplateSearchResult (pattern)
+* Template getTemplateDetailInfo (template)
+* List<Template> getUpdatableTemplates (userid)
 
 ## Notification
 
-* Get notifications
+* List<Notification> getNotifications (userid)
 
 # POST actions (create resources)
 
 ## User
 
-* Add friend
+* Bool addFriend (userid, friend_id)
 
 ## Game
 
-* Create new live game
-* Invite new player
+* GameCode createLiveGame (userid, template)
+* Bool invitePlayer (player_id, game)
 
 ## Market
 
-* Add owned item
+* Bool addInstalledTemplate (userid, template)
 
 # Actions PUT (update resources)
 
 ## User
 
-* Update info (email, pseudo, PP)
+* Bool updatePseudo (pseudo)
+* Bool updatePassword (password)
+* Bool updatePP (PP)
 
 ## Game
 
-* Update live game state
-* Join live game
+* Bool updateGameCell (userid, grid_cell_index, value)
+* Bool joinGame (userid, gameCode)
 
 ## Notification
 
-* Notification read
+* Bool notificationRead (userid, notification)
 
 # Actions DELETE (delete resources)
 
 ## User
 
-* Delete friend
-* Delete account
+* Bool deleteFriend (userid, friend_id)
+* Bool deleteAccount (userid)
 
 ## Game
 
-* Delete live game (only if game admin)
-* Delete game from history
-* Remove player from live game (only if game admin)
+* Bool deleteLiveGame (userid, game) ; only if game admin
+* Bool deleteGameHistory (userid, game)
+* Bool removePlayerFromLiveGame (userid, game, player_id) ; only if game admin
 
 ## Market
 
-* Delete owned item
+* Bool deleteInstalledTemplate (userid, template)
 
 ## Notification
 
-* Delete notification
+* Bool deleteNotification (userid, notification)
