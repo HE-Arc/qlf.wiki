@@ -3,26 +3,26 @@
 ## User
 
 * [email, pseudo, PP] getInfo (userid)
-* List<User> getFriendsList (userid)
-* List<User> getFriendSearchResult (pattern)
+* List(User) getFriendsList (userid)
+* List(User) getFriendSearchResult (pattern)
 
 ## Game
 
-* List<Game> getLiveGames (userid)
-* List<Game> getHistoryGames (userid)
+* List(Game) getLiveGames (userid)
+* List(Game) getHistoryGames (userid)
 * Game getCurrentLiveGame (game, userid) ; or push from server ?
 
 ## Market
 
-* List<Template> getInstalledTemplates (userid) ; or locally stored ? android ? web client ?
-* List<Template> getUninstalledTemplates (userid, lastTemplateId)
-* List<Template> getTemplateSearchResult (pattern)
+* List(Template) getInstalledTemplates (userid) ; or locally stored ? android ? web client ?
+* List(Template) getUninstalledTemplates (userid, lastTemplateId)
+* List(Template) getTemplateSearchResult (pattern)
 * Template getTemplateDetailInfo (template)
-* List<Template> getUpdatableTemplates (userid)
+* List(Template) getUpdatableTemplates (userid)
 
 ## Notification
 
-* List<Notification> getNotifications (userid)
+* List(Notification) getNotifications (userid)
 
 # POST actions (create resources)
 
