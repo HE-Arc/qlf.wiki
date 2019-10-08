@@ -4,7 +4,7 @@
 
 Le projet consiste en une application web frontend/backend ainsi qu'une application mobile. 
 
-L'application permettetra d'accéder à des fiches de jeux de société afin d'aider les joueurs à noter les scores ainsi que diverses informations quant au déroulement du jeu. Chaque joueur accède ainsi durant une partie à sa fiche personnelle. L'application permet d'accéder à différentes features donnant la possibilité de mener à bien une partie de jeu tels que des lancers de dé ou des créations aléatoire d'équipe.
+L'application permettetra d'accéder à des fiches de jeux de société afin d'aider les joueurs à noter les scores ainsi que diverses informations quant au déroulement du jeu. Chaque joueur accède ainsi durant une partie à sa fiche personnelle. L'application permet d'accéder à différentes outils donnant la possibilité de mener à bien une partie de jeu tels que des lancers de dé ou des créations aléatoire d'équipe.
 
 Ces fiches se mettront à jour grâce à une API développée dans le cours de développement Mobile et Web. 
 
