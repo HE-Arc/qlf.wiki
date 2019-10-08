@@ -18,18 +18,24 @@ Il y aura également une gestion d'utilisateur où l'on pourra ajouter des amis 
 
 ## Objectifs principaux
 
-* Création de la base de donnée et des tables.
-* Faire un serveur Laravel REST
-    * Le serveur contiendra des fiches de jeu que l'on peut utiliser
-    * Le serveur aura aussi des user avec une gestion "d'ami" entre joueur
-* Communication entre les groupes d'amis et leurs fiches dans un groupe
-* Page web
+* Mise en place d'une méthode de stockage des fiches de jeux et de parties
+* API permettant de:
+  * Accéder au marché, aux fiches de jeux
+  * Créer ou accéder des parties
+  * Modifier les champs (scores) d'une partie
+  * Archiver une partie
+* Application web permettant à l'utilisateur d'utiliser les différents points énoncés ci-dessus quant à l'API
+* Gestion d'inscription, connexion permettant de premièrement accéder à l'historique de parties
+* [Outils](#idées-doutils) pour accompagner les parties
 
-## Objectifs secondaire
+## Objectifs secondaires
 
-* Edition de fiche de score en ligne, pouvoir en créer, en upload depuis la page web
+* Gestion d'amis:
+  * Ajout d'amis
+  * Création de groupes
+* Création et édition des templates (fiches de jeux)
 
-## Idées de features
+## Idées d'outils
 * integer
     * Dice roller (Simple et custom)
     * Integer (btw m and n)
