@@ -10,11 +10,11 @@ Ces fiches se mettront à jour grâce à une API développée dans le cours de d
 
 Il y aura également une gestion d'utilisateur où l'on pourra ajouter des amis dans un groupe et avoir une fiche de jeu chacun. 
 
-## outils
-- PhpMyAdmin
-- Laravel
-- REACT
-- REST
+## Spécifications
+- Base de données relationnelle
+- Framework PHP Laravel
+- Front-end avec React.js ou Vue.js
+- API REST
 
 ## Objectifs principaux
 
