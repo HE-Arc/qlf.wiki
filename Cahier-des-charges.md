@@ -2,7 +2,7 @@
 
 ## Cahier des charges
 
-Développement d'une API REST avec le framework PHP Laravel. Dans un premier temps, cette API permet à un client web ainsi qu'à une application client Android (développée dans le cadre du cours de développement mobile) d'accéder à des fiches de jeux de société stockées dans une base de données. En fonction du temps à disposition, diverses autres fonctionnalités seront ajoutées à l'API.
+Développement d'une API REST avec le framework PHP Laravel et d'une application client utilisant cette API. Dans un premier temps, cette API permet à un client web ainsi qu'à une application client Android (développée dans le cadre du cours de développement mobile) d'accéder à des fiches de jeux de société stockées dans une base de données. En fonction du temps à disposition, diverses autres fonctionnalités seront ajoutées à l'API.
 
 ## Objectifs principaux
 
