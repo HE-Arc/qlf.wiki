@@ -1,4 +1,4 @@
-# Projet Développement Web
+# Projet de Développement Web
 
 ## Cahier des charges
 
