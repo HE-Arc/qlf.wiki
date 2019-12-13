@@ -12,7 +12,7 @@
 
 This creates the encryption keys needed to generate secure access tokens. In addition, the command will create « personal access » and « password grant » clients which will be used to generate access tokens.
 
-## Configuration
+## Configuration
 
 Before your application can issue tokens via the client credentials grant, you will need to create a client credentials grant client :
 
