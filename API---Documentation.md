@@ -1,11 +1,11 @@
-# API - Documentation
+# API - Documentation
 
 ## How to use the API
 
 There are two ways of using the API :
 
-- GET : fetches data from the server and then updates some content on the client application.
-- POST/PUT/DELETE : sends a form to the server - in order to create/update/delete some resources - and then displays a result message.
+- **GET** : fetches data from the server and then updates some content on the client application.
+- **POST/PUT/DELETE** : sends a form to the server - in order to create/update/delete some resources - and then displays a result message.
 
 ### How to use GET
 
@@ -20,14 +20,18 @@ Create an element with the `fetch-update` class and the following attributes :
 
 The trigger element :
 
-`<div id="fetch-target">
+```
+<div id="fetch-target">
     The request result will be displayed here...
 </div>
-<button class="btn fetch-update" href="api/user" data-target="#fetch-target" data-parser="fetchParser" data-replace="true">Fetch !</button>`
+<button class="btn fetch-update" href="api/user" data-target="#fetch-target" data-parser="fetchParser" data-replace="true">Fetch !</button>
+```
 
 The JSON parsing function :
 
-`function fetchParser(data)
+```
+function fetchParser(data)
 {
     return data['name'];
-}`
+}
+```
