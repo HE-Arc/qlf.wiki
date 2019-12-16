@@ -36,3 +36,14 @@ function fetchParser(data)
     return data['name'];
 }
 ```
+
+### How to use POST/PUT/DELETE
+
+Create a form with the `fetch-submit` class and the following attributes :
+
+- **action** : the URL to submit the form to
+- **method** : the REST method
+- **data-callback** *(optional)* : the name of the callback function
+- **data-clear** *(optional)* : wether to clear the form inputs
+
+#### Example
