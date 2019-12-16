@@ -35,4 +35,3 @@ Développement d'une API REST avec le framework PHP Laravel et d'une application
 
 * Framework PHP Laravel 6.4
 * Base de données relationnelle
-* Frontend Vue.js
