@@ -18,7 +18,7 @@ Create an element with the `fetch-update` class and the following attributes :
 
 #### Example
 
-The trigger element :
+The target element and the trigger element :
 
 ```
 <div id="fetch-target">
