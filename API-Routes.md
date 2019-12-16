@@ -20,3 +20,8 @@
 | joinGame     | POST         | The user joins the game                 | The game to join | Request status                  |
 
 ## Gamesheet
+
+| Route                  | Method | Description                | Input         | Output             |
+|------------------------|--------|----------------------------|---------------|--------------------|
+| gamesheets             | GET    | Returns all the gamesheets |               | All the gamesheets |
+| gamesheets/{gamesheet} | GET    | Returns the gamesheet      | The gamesheet | The gamesheet info |
