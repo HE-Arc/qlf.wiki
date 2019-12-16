@@ -1,4 +1,4 @@
-# API - Documentation
+# API - How to use
 
 ## How to use the API
 
@@ -24,6 +24,7 @@ The target element and the trigger element :
 <div id="fetch-target">
     The request result will be displayed here...
 </div>
+
 <button class="btn fetch-update" href="api/user" data-target="#fetch-target" data-parser="fetchParser" data-replace="true">Fetch !</button>
 ```
 
