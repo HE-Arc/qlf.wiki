@@ -1,8 +1,18 @@
+# Home
+
 [[Cahier des charges]]
 
-[[REST API]]
+## API Documentation
 
-### Exemples de JSON
+[[Install and configure Passport (API token management)]]
+
+[[API How to use]]
+
+[[API Routes]]
+
+[[API Authenticate]]
+
+## Exemples de JSON
 
 * [Uno.json](/HE-Arc/qlf/wiki/ExampleJSON/Uno.json)
 * [Yahtzee.json](/HE-Arc/qlf/wiki/ExampleJSON/Yahtzee.json)
