@@ -37,7 +37,7 @@ function fetchParser(data)
 }
 ```
 
-### How to use POST/PUT/DELETE
+### How to use POST
 
 Create a form with the `fetch-submit` class and the following attributes :
 
