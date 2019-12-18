@@ -5,7 +5,7 @@
 There are two ways of using the API :
 
 - **GET** : fetches data from the server and then updates some content on the client application.
-- **POST/PUT/DELETE** : sends a form to the server - in order to create/update/delete some resources - and then displays a result message.
+- **POST** : sends a form to the server - in order to create/update/delete some resources - and then displays a result message.
 
 ### How to use GET
 
